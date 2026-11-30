@@ -41,7 +41,6 @@
   grid-template-columns: 1fr 1fr min-content;
   grid-template-rows: min-content min-content 2fr 1fr;
   margin: var(--page-margin);
-  font-family: var(--main-font);
 }
 
 .header__rec-indicator {
