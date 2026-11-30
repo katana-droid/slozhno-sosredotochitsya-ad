@@ -5,13 +5,13 @@
 :root {
   --page-bg-image: url("../images/cover-image-dark.png");
   --accent-color: #ff0070;
+  --bg-color: #000028;
   --main-title-color: #DB00FF;
   --title-color: #000028;
-  --title-size: ;
   --h2-color: #FF0070;
-  --h2-size: ;
   --h3-color: #000028;
-  --h3-size: ;
+  --h4-color: ;
+  --h5-color: ;
   --main-text-color: #F1B2CE;
   --decoration-color: #FF0070;
   --page-margin: 10px;
