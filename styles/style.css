@@ -8,6 +8,7 @@
   background-size: cover;
   background-attachment: fixed;
   background-color: var(--bg-color);
+  margin-bottom: 40px;
 }
 
 .decorated-zone {
@@ -38,31 +39,99 @@
 
 .header {
   display: grid;
-  grid-template-columns: 1fr 1fr min-content;
-  grid-template-rows: min-content min-content 2fr 1fr;
-  margin: var(--page-margin);
+  grid-template-rows: min-content 1fr min-content 1fr;
+  margin: var(--page-margin) var(--page-margin) 0;
+  height: 100vh;
+  min-height: 668;
 }
 
 .header__rec-indicator {
-  grid-column: 3;
   grid-row: 1;
+  justify-self: end;
+  color: var(--decoration-color);
+  text-transform: uppercase;
+  font-size: 18px;
+  margin-right: 8px;
+}
+
+.header__rec-indicator::after {
+  content: '';
+  display: inline-block;
+  box-shadow: 0 0 5px 2px var(--accent-color);
+  margin-left: 10px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background-color: var(--decoration-color);
+}
+
+.header__theme-menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .header__theme-menu {
-  grid-column: 3;
   grid-row: 2;
+  justify-self: end;
+  align-self: center;
+}
+
+.header__theme-menu-button {
+  background-color: transparent;
+  text-transform: lowercase;
+  border: 1px solid transparent;
+  color: var(--decoration-color);
+}
+
+.header__theme-menu-button_active {
+  border: 1px solid var(--decoration-color);
+}
+
+.header__theme-menu-button:hover {
+  border: 1px solid rgb(var(--button-hover-color)/.4);
+}
+
+.header__theme-menu-button:focus {
+  outline: 0;
+}
+
+.header__theme-menu-button:focus-visible {
+  border-bottom: 1px solid var(--decoration-color);
 }
 
 .main-title {
-  grid-column: 1/3;
   grid-row: 3;
   font-weight: bold;
   font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
   text-shadow: 4px 4px 0 var(--accent-color);
   color: var(--main-title-color);
+  justify-self: start;
+  align-self: center;
+  line-height: 82.5%;
 }
 
 .header__title {
-  grid-column: 1/3;
   grid-row: 4;
+  font-size: 18px;
+  color: var(--h2-color);
+  justify-self: end;
+  align-self: center;
+  line-height: 1.3;
+}
+
+.title-decor {
+  background-color: var(--accent-color);
+}
+
+.main__advice-card {
+  border: 2px solid red;
+}
+
+.advice-card__item {
+  border: 2px solid green;
+}
+
+.item__point {
+  border: 2px solid blue;
 }

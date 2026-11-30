@@ -20,6 +20,7 @@
   --h5-color: #353430;
   --main-text-color: #353430;
   --decoration-color: #353430;
+  --button-hover-color: 53 52 48;
 }
 
 .theme-light .page {
@@ -35,4 +36,5 @@
   --h5-color: #353430;
   --main-text-color: #353430;
   --decoration-color: #353430;
+  --button-hover-color: 53 52 48;
 }

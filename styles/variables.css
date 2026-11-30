@@ -8,12 +8,13 @@
   --bg-color: #000028;
   --main-title-color: #DB00FF;
   --title-color: #000028;
-  --h2-color: #FF0070;
+  --h2-color: #000028;
   --h3-color: #000028;
-  --h4-color: ;
-  --h5-color: ;
+  --h4-color: #000028;
+  --h5-color: #000028;
   --main-text-color: #F1B2CE;
   --decoration-color: #FF0070;
+  --button-hover-color: 255 0 112;
   --page-margin: 10px;
   --main-font: 'IBM Plex mono';
 }
