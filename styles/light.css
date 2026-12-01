@@ -38,3 +38,7 @@
   --decoration-color: #353430;
   --button-hover-color: 53 52 48;
 }
+
+.theme-light .header__rec-indicator {
+  visibility: hidden;
+}
